@@ -1,0 +1,10 @@
+<p>{{name}}</p>
+<div *ngIf="isLoggedIn">
+    <h2>Welcome back, {{ name }}!</h2>
+</div>
+
+<ul>
+    <li *ngFor="let user of users ">
+       {{ user }}
+    </li>
+</ul>

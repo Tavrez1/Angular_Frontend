@@ -1,0 +1,9 @@
+
+<ul>
+    <li *ngFor="let task of tasks" 
+
+        [ngStyle]="{'color': task.completed ? 'green' : 'red'}">
+      {{ task.name }}
+      <button (click)='task.completed = !task.completed'>Mark</button>
+    </li>
+  </ul>
